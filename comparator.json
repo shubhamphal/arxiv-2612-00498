@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Arxiv261200498.markedPoint_mem_connectednessLocus_iff",
+    "Arxiv261200498.canonicalLens_eq_and_capturedSet_open_subset_interior",
+    "Arxiv261200498.coprime_bicycle_isolated_uncaptured_interior",
+    "Arxiv261200498.witnessPoly_irreducible_and_spectrum",
+    "Arxiv261200498.witnessRoot_trap_separation_and_not_captured",
+    "Arxiv261200498.witnessRoot_punctured_disk_capture_and_log_depth",
+    "Arxiv261200498.witnessRoot_height_one_root_separation",
+    "Arxiv261200498.witnessRoot_supercritical_zero_area_and_uncountable_addresses",
+    "Arxiv261200498.uncapturedSet_two_fourfold_orbit",
+    "Arxiv261200498.arxiv_2612_00498_question_8_1_resolution"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

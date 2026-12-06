@@ -1,0 +1,330 @@
+version: "v0.4"
+
+project:
+  name: "arxiv-2612-00498"
+  description: >
+    Complete Lean 4 and Mathlib formalization answering four parts of Question 8.1 (Section 8,
+    p. 34) of Bernat Espigule ("Quadratic integers in the connectedness loci of collinear
+    fractals", arXiv:2612.00498, November 30, 2026), together with the non-quadratic
+    arithmetic-family logarithmic capture-depth question (Section 7.4, p. 32) of Bernat Espigule
+    and David Juher ("Semialgebraic interior layers in root closures of bounded-height integer
+    polynomials", arXiv:2603.07397, 2026). For the n-digit collinear self-similar family E(c, n),
+    its connectedness locus M_n, canonical capture lens X_n, finite parallelogram-capture locus
+    Theta_fin(n) with capture depth kappa_n, and non-real uncaptured locus Upsilon_n, we prove a
+    general coprime-bicycle criterion for every n >= 2 and instantiate it at n = 2 on the root
+    q_* = 0.200216244583 + 1.436156925788 i (rounded to 12 places) of the irreducible norm-2
+    sextic X^6 + 2 X^4 + X^3 + X^2 + 2. Having conjugate moduli |q_*| > sqrt(2), |r_1| > 1, and
+    |r_2| < 1, q_* is neither a complex Pisot number nor an algebraic unit; a 21-state
+    forward-invariant escape core keeps its inverse-branch orbit at margin > 1/5 outside the
+    canonical trap, while coprime return cycles of lengths 5 and 8 and a four-parallelogram
+    annular cover prove |kappa_2(c) - log(1 / |c - q_*|) / log |q_*|| <= 12 for all
+    0 < |c - q_*| < 10^{-9}, yielding four isolated non-Pisot elements {q_*, -q_*, conj(q_*),
+    -conj(q_*)} in Upsilon_2 cap int(M_2), height-1 root separation |c - q_*| >= 10^{-3}
+    |q_*|^{-d}, zero planar Lebesgue measure of E(q_*, 2), and uncountably many digit addresses of
+    2 q_* in E(q_*, 3).
+  authors:
+    - "Shubham Milind Phal"
+    - "Gemini (Google DeepMind)"
+  responsible_maintainers:
+    - "Shubham Milind Phal"
+  license: "Apache-2.0"
+
+classification:
+  arxiv:
+    - "math.DS"
+    - "math.NT"
+    - "math.CV"
+  msc2020:
+    - "28A80"
+    - "11C08"
+    - "11R06"
+    - "30C15"
+    - "37F46"
+
+sources:
+  - title: "Isolated Non-Pisot Uncaptured Interior Points and Logarithmic Capture Depth in the Binary Collinear Connectedness Locus"
+    authors:
+      - "Shubham Milind Phal"
+      - "Gemini (Google DeepMind)"
+    type: "original-proof"
+    location: "paper/arxiv_2612_00498.pdf"
+    relationship: "other"
+    note: >
+      Accompanying self-contained 18-page AMS paper (LaTeX source at paper/arxiv_2612_00498.tex)
+      proving the marked-point connectedness criterion and canonical capture interiority, the
+      general all-n >= 2 coprime-bicycle criterion for isolated uncaptured interior points and
+      logarithmic capture depth, irreducibility and non-Pisot conjugate spectrum of
+      X^6 + 2 X^4 + X^3 + X^2 + 2, the 21-state forward-invariant non-capture certificate, the
+      four-parallelogram annular cover and explicit punctured-disk depth bound, height-1 root
+      separation, zero planar measure of E(q_*, 2), uncountable marked-point addresses in
+      E(q_*, 3), and the fourfold D_2 orbit in Upsilon_2 cap int(M_2), aligned 1-to-1 with all 20
+      public definitions and 10 exported theorems of Arxiv261200498.lean.
+    license: "Apache-2.0"
+    author_endorsement: "participated"
+  - title: "Quadratic integers in the connectedness loci of collinear fractals"
+    authors:
+      - "Bernat Espigule"
+    type: "preprint"
+    location: "https://arxiv.org/abs/2612.00498"
+    relationship: "background"
+    note: >
+      Preprint (November 30, 2026), arXiv:2612.00498; poses Question 8.1 (Section 8, p. 34) on
+      non-emptiness of Upsilon_2 cap int(M_2), whether elements of Upsilon_n cap int(M_n) must be
+      complex Pisot numbers, isolation in Upsilon_n, and logarithmic capture-depth behavior.
+  - title: "Semialgebraic interior layers in root closures of bounded-height integer polynomials"
+    authors:
+      - "Bernat Espigule"
+      - "David Juher"
+    type: "preprint"
+    location: "https://arxiv.org/abs/2603.07397"
+    relationship: "background"
+    note: >
+      Preprint (2026), arXiv:2603.07397; introduces canonical parallelogram capture layers and
+      poses the question on arithmetic families governing logarithmic capture depth (Section 7.4,
+      p. 32).
+  - title: "Collinear fractals and Bandt's conjecture"
+    authors:
+      - "Bernat Espigule"
+      - "David Juher"
+      - "Joan Saldana"
+    type: "paper"
+    location: "https://doi.org/10.3390/fractalfract8120725"
+    relationship: "background"
+    note: >
+      Fractal and Fractional 8 (2024), no. 12, art. 725; background on the n-digit collinear
+      self-similar families E(c, n) and their connectedness loci M_n.
+  - title: "Roots, Schottky semigroups, and a proof of Bandt's conjecture"
+    authors:
+      - "Danny Calegari"
+      - "Sarah Koch"
+      - "Alden Walker"
+    type: "paper"
+    location: "https://doi.org/10.1017/etds.2016.17"
+    relationship: "background"
+    note: >
+      Ergodic Theory and Dynamical Systems 37 (2017), no. 8, 2487-2555; background on interior
+      points of the binary connectedness locus M_2 and Bandt's conjecture.
+  - title: "On the Mandelbrot set for pairs of linear maps"
+    authors:
+      - "Christoph Bandt"
+    type: "paper"
+    location: "https://doi.org/10.1088/0951-7715/15/4/309"
+    relationship: "background"
+    note: >
+      Nonlinearity 15 (2002), no. 4, 1127-1147; foundational background on M_2, height-1 power
+      series zeros, and complex Pisot parameters.
+
+status:
+  scope: >
+    Complete, self-contained formalization of collinear self-similar attractors E(c, m),
+    normalized difference attractors, connectedness loci M_n, canonical capture lenses X_n,
+    parallelogram coordinates and canonical traps, finite capture loci Theta_fin(n), capture depth
+    kappa_n, non-real uncaptured loci Upsilon_n, complex Pisot numbers, the marked-point
+    equivalence and openness/interiority of Theta_fin(n), the general all-n >= 2 coprime-bicycle
+    theorem, irreducibility and non-Pisot conjugate spectrum of X^6 + 2 X^4 + X^3 + X^2 + 2, the
+    21-state forward-invariant escape certificate for q_*, the coprime (5, 8) return bicycle and
+    four-parallelogram annular cover yielding explicit punctured-disk capture and additive-12
+    logarithmic depth on 0 < |c - q_*| < 10^{-9}, uniform height-1 polynomial root separation,
+    zero planar Lebesgue measure of E(q_*, 2), uncountable marked-point addresses in E(q_*, 3),
+    the fourfold D_2 orbit in Upsilon_2 cap int(M_2), and the combined four-part resolution of
+    Question 8.1 of arXiv:2612.00498.
+  completeness: "complete"
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "Gemini"
+      framework: "Google DeepMind proving and verification pipeline"
+      tool_setup: >
+        Gemini system performing proof construction, Lean 4 formalization against Mathlib, kernel
+        and axiom verification, comparator checking, and AMS paper preparation.
+      scope: >
+        Marked-point connectedness equivalence and canonical parallelogram capture interiority,
+        general all-n >= 2 coprime-bicycle isolation and logarithmic capture-depth criterion,
+        sextic non-Pisot witness construction and root-disk spectrum certification, 21-state
+        forward-invariant non-capture certificate, analytic four-parallelogram annular cover and
+        explicit punctured-disk capture-depth bound, height-1 root separation, zero planar measure
+        of E(q_*, 2) and uncountable addresses, fourfold orbit invariance, Lean 4 formalization in
+        Arxiv261200498.lean, and companion paper paper/arxiv_2612_00498.tex.
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "Shubham Milind Phal"
+  notes: >
+    Verified statement fidelity of all 20 public definitions and all 10 exported theorems against
+    Question 8.1 (Section 8, p. 34) of Bernat Espigule (arXiv:2612.00498) and Section 7.4 (p. 32)
+    of Bernat Espigule and David Juher (arXiv:2603.07397), checked zero-sorry zero-warning and
+    standard-axiom-only compilation under mathlibStandardSet linters at default heartbeat budget,
+    verified Challenge.lean against Solution.lean with the official Lean comparator, independently
+    checked the 21-state transition table, the four-region annular cover, and all polynomial and
+    numerical inequalities, and verified 1-to-1 declaration and proof alignment with
+    paper/arxiv_2612_00498.tex.
+
+dependencies:
+  lean: "leanprover/lean4:v4.35.0-rc2"
+  mathlib: "v4.35.0-rc2"
+
+entrypoints:
+  - "Arxiv261200498"
+
+alignment:
+  definitions:
+    - source: "Section 1.1, Eq. (1)"
+      lean: "Arxiv261200498.collinearDigits"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Symmetric step-2 integer digit set A_m = {-m + 1, -m + 3, ..., m - 1}."
+    - source: "Section 1.1, Eq. (4)"
+      lean: "Arxiv261200498.diffDigits"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Normalized difference digit set D_n = {d in Z : |d| <= n - 1}."
+    - source: "Section 1.1, Eq. (2)"
+      lean: "Arxiv261200498.collinearAttractor"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Self-similar collinear attractor E(c, m) realized as convergent digit power series."
+    - source: "Section 1.1, Eq. (4)"
+      lean: "Arxiv261200498.normDiffAttractor"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Normalized difference attractor Delta_c(n) = (2 c)^{-1} E(c, 2 n - 1)."
+    - source: "Section 1.1, Eq. (3)"
+      lean: "Arxiv261200498.connectednessLocus"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Connectedness locus M_n = {c in C : |c| > 1 and E(c, n) is connected}."
+    - source: "Section 1.1, Eq. (5)"
+      lean: "Arxiv261200498.canonicalLens"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Canonical capture lens X_n = {c in C : |c| > 1 and |c|^2 / 2 + |Re c| < n - 1/2}."
+    - source: "Section 1.1, Eq. (6)"
+      lean: "Arxiv261200498.coordL1"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "First real-linear parallelogram coordinate l_1(c, w) = Im(c w) / Im c."
+    - source: "Section 1.1, Eq. (6)"
+      lean: "Arxiv261200498.coordL2"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Second real-linear parallelogram coordinate l_2(c, w) = Im(c^2 w) / Im c."
+    - source: "Section 1.1, Eq. (7)"
+      lean: "Arxiv261200498.canonicalTrap"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Normalized open canonical parallelogram trap Q_n(c)."
+    - source: "Section 1.1, Eq. (7)"
+      lean: "Arxiv261200498.canonicalParallelogram"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Raw canonical parallelogram C_n(c) = 2 c Q_n(c) in E(c, 2 n - 1)."
+    - source: "Section 1.1, Eq. (8)"
+      lean: "Arxiv261200498.rawBranchWord"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Iterated raw inverse branch along a finite word of digits in A_{2 n - 1}."
+    - source: "Section 1.1, Eq. (8)"
+      lean: "Arxiv261200498.invBranchWord"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Iterated normalized inverse branch T_{c, u}(w) along a word u of digits in D_n."
+    - source: "Section 1.1, Eq. (9)"
+      lean: "Arxiv261200498.IsCapturedAtDepth"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Depth-k canonical capture predicate for the marked orbit of 2 c (equivalently 1)."
+    - source: "Section 1.1, Eq. (9)"
+      lean: "Arxiv261200498.capturedSet"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Finite parallelogram-capture locus Theta_fin(n) inside X_n setminus R."
+    - source: "Section 1.1, Eq. (9)"
+      lean: "Arxiv261200498.captureDepth"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Minimal canonical capture depth kappa_n(c)."
+    - source: "Section 1.1, Eq. (10)"
+      lean: "Arxiv261200498.uncapturedSet"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Non-real uncaptured locus Upsilon_n = (M_n cap X_n) setminus (Theta_fin(n) cup R)."
+    - source: "Section 1.1"
+      lean: "Arxiv261200498.IsComplexPisot"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Complex Pisot number predicate for non-real algebraic integers with all conjugates outside {q, conj(q)} strictly inside the unit disk."
+    - source: "Section 1.2, Theorem 1.3"
+      lean: "Arxiv261200498.witnessPoly"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Monic norm-2 witness sextic f(X) = X^6 + 2 X^4 + X^3 + X^2 + 2 in Z[X]."
+    - source: "Section 1.2, Theorem 1.3"
+      lean: "Arxiv261200498.IsWitnessRoot"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Isolating predicate selecting the unique upper-half-plane largest-modulus root q_* of witnessPoly."
+    - source: "Section 3.2, Lemma 3.3"
+      lean: "Arxiv261200498.invBranchDeriv"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Parameter derivative recursion D_q(u; dw, w) of the normalized inverse-branch map T_{c, u}."
+  statements:
+    - source: "Theorem 1.1(a), Section 2"
+      lean: "Arxiv261200498.markedPoint_mem_connectednessLocus_iff"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Marked-point criterion: 2 c in E(c, 2 n - 1) implies c in M_n for all n >= 2, and is equivalent at n = 2."
+    - source: "Theorem 1.1(b), Section 2"
+      lean: "Arxiv261200498.canonicalLens_eq_and_capturedSet_open_subset_interior"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Lens equivalence, raw/normalized capture equivalence, and openness of Theta_fin(n) subset int(M_n) for all n >= 2."
+    - source: "Theorem 1.2, Section 3"
+      lean: "Arxiv261200498.coprime_bicycle_isolated_uncaptured_interior"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "General all-n >= 2 coprime-bicycle criterion giving an isolated point of Upsilon_n in int(M_n), punctured-disk logarithmic capture depth, and uncountable addresses."
+    - source: "Theorem 1.3, Section 4"
+      lean: "Arxiv261200498.witnessPoly_irreducible_and_spectrum"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Irreducibility of witnessPoly over Q, full three-pair non-real conjugate spectrum, existence/uniqueness of q_* in X_2, |q_*| > sqrt(2), and refutation of IsComplexPisot q_* and IsUnit q_*."
+    - source: "Theorem 1.4(a), Table 1, Section 5.1"
+      lean: "Arxiv261200498.witnessRoot_trap_separation_and_not_captured"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Uniform canonical trap separation > 1/5 over all normalized words and non-capture q_* notin Theta_fin(2)."
+    - source: "Theorem 1.4(b), Lemma 5.1, Table 2, Section 5.3"
+      lean: "Arxiv261200498.witnessRoot_punctured_disk_capture_and_log_depth"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Explicit punctured-disk capture and |kappa_2(c) - log(1 / |c - q_*|) / log |q_*|| <= 12 on 0 < |c - q_*| < 10^{-9}, yielding q_* in Upsilon_2 cap int(M_2) isolated in B(q_*, 10^{-9})."
+    - source: "Theorem 1.4(c), Section 6"
+      lean: "Arxiv261200498.witnessRoot_height_one_root_separation"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Uniform separation |c - q_*| >= 10^{-3} |q_*|^{-d} of q_* from all roots of nonzero degree-d height-1 integer polynomials."
+    - source: "Theorem 1.4(d), Section 6"
+      lean: "Arxiv261200498.witnessRoot_supercritical_zero_area_and_uncountable_addresses"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Supercritical modulus |q_*| > sqrt(2), zero planar Lebesgue measure of E(q_*, 2), and uncountably many digit addresses of 2 q_* in E(q_*, 3)."
+    - source: "Theorem 1.4(e), Section 6"
+      lean: "Arxiv261200498.uncapturedSet_two_fourfold_orbit"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Four pairwise distinct non-Pisot isolated elements {q_*, -q_*, conj(q_*), -conj(q_*)} in Upsilon_2 cap int(M_2) with shared logarithmic depth law."
+    - source: "Theorems 1.3-1.4, Sections 4-6"
+      lean: "Arxiv261200498.arxiv_2612_00498_question_8_1_resolution"
+      module: "Arxiv261200498"
+      status: "exact"
+      note: "Combined four-part resolution of Question 8.1 of Bernat Espigule (arXiv:2612.00498, Section 8, p. 34) and Section 7.4 (p. 32) of Bernat Espigule and David Juher (arXiv:2603.07397)."
